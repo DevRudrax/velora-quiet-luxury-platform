@@ -6,7 +6,7 @@ VELORA is a full-fledged, responsive Single Page Application (SPA) designed with
 - **7 Integrated Views**: Home, Shop All, Product Details, Shopping Bag, Checkout, Order Confirmation, and My Account.
 - **Client-Side Hash Router**: Real-time routing without page reloads.
 - **Cart & Wishlist Persistence**: LocalStorage state management.
-- **Interactive UI**: Color swatches, size pickers, size guide modal, promo code discount engine (`VELORA10`), filter & search engine, and live order tracking.
+- **Interactive UI**: Color swatches, size pickers, size guide modal, promo code discount engine (`VELORA10`), filter & search engine, and live order tracking...
 
 ## Running Locally
 
